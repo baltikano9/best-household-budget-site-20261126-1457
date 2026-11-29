@@ -1,0 +1,6 @@
+[
+  { "file": "1-overview.jpg", "name": "1-overview.jpg", "path": "#/", "query": "index.html", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-planner.jpg", "name": "2-planner.jpg", "path": "#/planner", "query": "index.html#/planner", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-goals.jpg", "name": "3-goals.jpg", "path": "#/goals", "query": "index.html#/goals", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-categories-phone.jpg", "name": "4-categories-phone.jpg", "path": "#/categories", "query": "index.html#/categories", "viewport": { "width": 390, "height": 844 } }
+]

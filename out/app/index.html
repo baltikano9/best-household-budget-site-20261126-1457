@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tallyhouse: a household budget with a monthly plan, category tracker, planner, savings goals and sourced benchmarks.">
+  <meta name="theme-color" content="#1f4a3d">
+  <title>Tallyhouse household budget</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to the budget</a>
+  <header class="site-head">
+    <a class="brand" href="#/" aria-label="Tallyhouse, go to the overview">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1f4a3d"/><path d="M7 16.5 16 8l9 8.5V25H7z" fill="#f6efe0"/><path d="M12 25v-6h8v6" fill="#c98a12"/></svg>
+      <span>Tallyhouse<small>household budget</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="">Overview</a>
+      <a href="#/categories" data-nav="categories">Categories</a>
+      <a href="#/planner" data-nav="planner">Planner</a>
+      <a href="#/year" data-nav="year">12 months</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/benchmarks" data-nav="benchmarks">Sources</a>
+      <a href="#/tips" data-nav="tips">Tips</a>
+    </nav>
+  </header>
+
+  <main id="view" tabindex="-1">
+    <p class="loading">Loading the budget…</p>
+  </main>
+  <noscript><p class="loading">Tallyhouse needs JavaScript on to draw the budget and add up the totals.</p></noscript>
+
+  <footer class="site-foot">
+    <p><b>Tallyhouse</b> shows an example household (the Marlowes) with invented numbers. Published figures are named with their source, year and the date they were checked on the Sources page.</p>
+    <p>Your edits stay in this browser only; nothing is sent anywhere.</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
